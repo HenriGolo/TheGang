@@ -1,0 +1,3 @@
+[submodule "ingescape"]
+	path = ingescape
+	url = https://github.com/zeromq/ingescape
